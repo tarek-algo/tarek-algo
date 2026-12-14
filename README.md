@@ -82,12 +82,9 @@
 
 ### 📈 Contribution Activity
 
-### 📈 Contribution Activity
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tarek-algo&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/tarek-algo/tarek-algo/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
-
 ---
 
 <div align="center">
